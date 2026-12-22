@@ -176,3 +176,5 @@
 .onde{background:radial-gradient(circle at 50% 46%,#7a1210,#2a0b0a 62%,var(--noite));display:grid;place-items:center}.onde img{width:46%;height:auto;object-fit:contain!important;position:relative}.onde i{position:absolute;inset:0;margin:auto;width:40%;aspect-ratio:1;border:2px solid #ffffff80;border-radius:50%;animation:onde 4.5s infinite linear}.onde i:nth-child(2){animation-delay:-1.5s}.onde i:nth-child(3){animation-delay:-3s}@keyframes onde{from{scale:.9;opacity:.9}to{scale:3.4;opacity:0}}
 .p-hist .vai{position:absolute;right:26px;bottom:26px}.p-hist .cx{padding-right:70px}.tb td.pc{white-space:nowrap}.onde img{width:52%!important}.ano .foto{max-width:66vh}
 @media(max-width:900px){.ano .foto{max-width:none}}
+/* a personagem entra por CSS e sem opacidade zero: assim ela conta cedo como maior elemento (LCP) */
+.js .orb__ana,.js .festa__a .an{animation:chega 1.2s var(--ease) both}@keyframes chega{from{transform:translateY(90px)}}
