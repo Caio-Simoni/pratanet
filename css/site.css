@@ -3,7 +3,7 @@
 @font-face{font-family:"Inter V";src:url(../fontes/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
 :root{
   --papel:#f8f4ef;--papel2:#f1e9e0;--tinta:#17110f;--tinta2:#5b4f49;--linha:rgba(23,17,15,.13);--noite:#170c0b;--noite2:#26120f;
-  --verm:#e3101b;--verm2:#ff3b2f;--verm3:#a50a13;--chama:#ff6a2b;--ouro:#ffd166;--verde:#1fae54;
+  --verm:#e3101b;--verm2:#ff3b2f;--verm3:#a50a13;--chama:#ff6a2b;--ouro:#ffd166;--verde:#168f43;
   --ft:"Bricolage",system-ui,sans-serif;--fc:"Inter V",system-ui,-apple-system,"Segoe UI",sans-serif;
   --larg:1320px;--lado:clamp(20px,4vw,48px);--resp:clamp(72px,8.5vw,136px);--ease:cubic-bezier(.22,1,.36,1);--mola:cubic-bezier(.34,1.56,.64,1);
   --topo:92px;--cor:var(--verm)}
