@@ -87,6 +87,9 @@ a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit;c
 .vivo::before{content:"";width:10px;height:10px;border-radius:50%;background:#58e38c;box-shadow:0 0 0 0 #58e38c99;animation:ping 1.9s infinite}
 .vivo.fechado::before{background:var(--ouro);animation:none}.claro .vivo{background:#fff}
 @keyframes ping{to{box-shadow:0 0 0 12px #58e38c00}}
+/* pausar o que se mexe sozinho (WCAG 2.2.2). So os lacos: pausar tudo congelaria as entradas no meio */
+.parado :is(.pisca,.varal circle,.nat__b,.rede line,.festa__a .le,.onde i),.parado :is(.zap__b,.sim__r)::after,.parado .vivo::before{animation-play-state:paused!important}
+.pausa{background:none;color:inherit;font:inherit;text-decoration:underline;text-underline-offset:3px;padding:10px 0;min-height:44px;cursor:pointer}
 /* rodapé */
 .pe{background:var(--noite);color:#fff;padding:clamp(70px,9vw,130px) 0 40px;overflow:clip;position:relative}
 .pe__g{font:800 clamp(3rem,10.4vw,10.6rem)/.86 var(--ft);font-stretch:80%;letter-spacing:-.05em;margin-bottom:clamp(40px,6vw,80px)}

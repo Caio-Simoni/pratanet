@@ -12,6 +12,10 @@ const guarda={ler(k){try{return localStorage.getItem(k)}catch(e){return null}},p
 gsap.registerPlugin(ScrollTrigger);gsap.defaults({ease:"expo.out",duration:1});
 const conta=(el,de,ate,f=v=>Math.round(v).toLocaleString("pt-BR"),d=.9)=>{if(QUIETO){el.textContent=f(ate);return}const o={v:de};return gsap.to(o,{v:ate,duration:d,ease:"power3.out",overwrite:true,onUpdate:()=>el.textContent=f(o.v)})};
 const visivel=(el,f,m="0px")=>new IntersectionObserver(([e])=>f(e.isIntersecting),{rootMargin:m}).observe(el);
+/* pausar movimento: vale no site todo e fica lembrado. Os lacos de script perguntam por PARADO */
+let PARADO=guarda.ler("parado")==="1";
+const pintaPausa=()=>{H.classList.toggle("parado",PARADO);$$(".pausa").forEach(b=>{b.setAttribute("aria-pressed",PARADO);b.textContent=PARADO?"Voltar o movimento":"Pausar movimento"})};
+$$(".pausa").forEach(b=>{if(QUIETO){b.hidden=true;return}b.hidden=false;b.addEventListener("click",()=>{PARADO=!PARADO;guarda.por("parado",PARADO?"1":"0");pintaPausa()})});pintaPausa();
 /* de onde partiu o clique: a tela nova abre em círculo dali */
 addEventListener("click",e=>{const a=e.target.closest("a[href]");if(a&&a.origin===location.origin&&e.clientX)try{sessionStorage.setItem("clique",JSON.stringify([e.clientX,e.clientY]))}catch(_){}},true);
 /* cidade escolhida vale para o site todo */

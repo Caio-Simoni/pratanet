@@ -178,3 +178,6 @@
 @media(max-width:900px){.ano .foto{max-width:none}}
 /* a personagem entra por CSS e sem opacidade zero: assim ela conta cedo como maior elemento (LCP) */
 .js .orb__ana,.js .festa__a .an{animation:chega 1.2s var(--ease) both}@keyframes chega{from{transform:translateY(90px)}}
+
+/* telas de cidade */
+.ljs.um{height:auto;min-height:0}.ljs.um .t1 em{color:var(--ouro)}.ljs.um .lj{min-height:min(82svh,760px)}.tb.cid thead th{font-size:.92rem;color:var(--tinta2);font-weight:600}.tb.cid td:nth-child(4){max-width:260px}
